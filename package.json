@@ -27,6 +27,9 @@
         "onStartupFinished"
     ],
     "capabilities": {
+        "agentsWindow": {
+            "supported": true
+        },
         "virtualWorkspaces": {
             "supported": "limited",
             "description": "In virtual workspaces, code navigation features are not supported."
